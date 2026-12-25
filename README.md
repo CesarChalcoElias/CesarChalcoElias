@@ -14,7 +14,8 @@
 
 ## 👋 This is what I do
 
-I'm a Machine Learning Engineer at **Yape**, with a background in production ML across fintech, retail, and insurance. I love reading and writing about AI engineering. These days, my main focus is building reliable agentic systems.
+I'm a Machine Learning Engineer, with a background in production ML systems across fintech, retail, and insurance. I love reading and writing about AI engineering in general.  
+These days, I’m focused on developing cross-cutting capabilities for agentic systems and building trustworthy agents at scale.
 
 In particular:
 
