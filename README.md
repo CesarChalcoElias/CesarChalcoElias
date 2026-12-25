@@ -10,8 +10,6 @@
   <img src="./assets/tech-stack.svg" width="100%" alt="Python, R, Go, SQL, JavaScript, TypeScript, FastAPI, MLflow, scikit-learn, Azure, Databricks, GCP, Kubernetes, Redis, Terraform, Docker, Airflow"/>
 </p>
 
-<p align="center">Lima, Peru</p>
-
 ## 👋 This is what I do
 
 I'm a Machine Learning Engineer, with a background in production ML systems across fintech, retail, and insurance. I love reading and writing about AI engineering in general.  
@@ -31,4 +29,4 @@ In particular:
   <a href="https://tenor.com/view/wallace-and-gromit-wallace-gromit-train-tracks-gif-8865867"><img src="./assets/gromit-llm.gif" width="440" alt="Gromit laying train tracks one at a time, just like an LLM predicting the next word."/></a>
 </p>
 
-Outside work, I'm exploring agent harnesses, RL environments, and post-training.
+Outside work, I'm exploring agent harnesses, RL environments, and post-training for LLMs.
